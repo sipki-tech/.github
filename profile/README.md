@@ -1,7 +1,7 @@
 Sipki Tech builds for the agent-centric economy, where AI agents do part of a company's work.
 
 - **AI adoption.** We help companies put AI to work and support them after launch.
-- **Our own models.** sipki-guard finds hidden commands meant for AI in emails and documents. sipki-pii hides personal data before it goes to an external LLM.
+- **Our own models.** sipki-guard protects AI agents from prompt injection. It checks prompts, skills, MCP tools, web pages, emails and documents, and stops dangerous actions before they run. sipki-pii hides personal data before it goes to an external LLM.
 - **Products that cut the cost of agents and hardware.** For example, sipki-guard checks a short request in 36 ms on integrated graphics, with no dedicated GPU server.
 
 ## Developer tools
