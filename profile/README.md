@@ -1,9 +1,11 @@
-We build our own AI models and tools for developers, and work on making AI agents safe to trust with real work.
+Sipki Tech builds for the agent-centric economy, where AI agents do part of a company's work.
 
-## Products
+- **AI adoption.** We help companies put AI to work and support them after launch.
+- **Our own models.** sipki-guard finds hidden commands meant for AI in emails and documents. sipki-pii hides personal data before it goes to an external LLM.
+- **Products that cut the cost of agents and hardware.** For example, sipki-guard checks a short request in 36 ms on integrated graphics, with no dedicated GPU server.
 
-- **sipki-guard**: a model that finds hidden commands meant for AI in emails, web pages and documents.
-- **sipki-pii**: a model that hides personal data before it goes to an external LLM.
+## Developer tools
+
 - **[Tobari](https://tobari.sipki.tech)**: a workspace for AI agents on your Mac. Close the window and the agents keep working.
 
   ```sh
